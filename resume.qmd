@@ -33,10 +33,15 @@ format:
 
 ## Profile
 
-- I specialize in forecasting and statistical modeling, with a particular focus on time series.
-- My background in economics and data science, together with experience working with alternative, unstructured, and high-dimensional data, broadens the range of quantitative problems I can tackle and the perspectives I bring to them.
-- I combine this expertise with data engineering and software development practices to build reliable analytical pipelines and decision-support solutions.
-- Author of [*R for Economic Research*](https://book.rleripio.com){target="_blank" rel="noopener"}.
+- I'm a data scientist with a master's degree in economics and about 10 years of experience in economic research at asset managers such as Itaú Asset and Kapitalo.
+
+- I build end-to-end solutions for data analysis and modeling across a range of topics.
+
+- I draw on data engineering and software development throughout the process, from preparing the data to making the results available to others.
+
+- I regularly attend conferences to learn about new tools and methods and bring them into my work.
+
+- I'm the author of [*R for Economic Research*](https://book.rleripio.com){target="_blank" rel="noopener"}.
 
 :::
 

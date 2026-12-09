@@ -33,10 +33,15 @@ format:
 
 ## Perfil
 
-- Sou especialista em previsão e modelagem estatística, com foco em séries temporais.
-- Minha formação em economia e ciência de dados, somada à experiência com dados alternativos, não estruturados e de alta dimensão, amplia os problemas quantitativos com os quais posso trabalhar e as perspectivas que trago para eles.
-- Combino esse conhecimento com práticas de engenharia de dados e desenvolvimento de software para construir pipelines analíticos confiáveis e soluções de apoio à decisão.
-- Autor de [*R for Economic Research*](https://book.rleripio.com){target="_blank" rel="noopener"}.
+- Sou mestre em economia e cientista de dados, com cerca de dez anos de experiência em pesquisa econômica em gestoras como Itaú Asset e Kapitalo.
+
+- Desenvolvo soluções de ponta a ponta para problemas de análise de dados e modelagem em diferentes áreas.
+
+- Uso meus conhecimentos de engenharia de dados e desenvolvimento de software para atuar desde a preparação dos dados até a disponibilização dos resultados.
+
+- Participo regularmente de conferências para conhecer novas ferramentas e métodos e incorporá-los ao meu trabalho.
+
+- Sou autor de [*R for Economic Research*](https://book.rleripio.com){target="_blank" rel="noopener"}.
 
 :::
 
