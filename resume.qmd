@@ -16,7 +16,7 @@ format:
 <div class="resume-header">
   <span class="section-kicker">Resume</span>
   <h1>João Renato Leripio</h1>
-  <p class="resume-role">Forecasting, Statistical Modeling & Data Science</p>
+  <p class="resume-role">Economic Research & Data Science</p>
   <div class="resume-contact">
     <span>Brazilian</span>
     <a href="mailto:joao@rleripio.com">joao@rleripio.com</a>

@@ -4,7 +4,7 @@ page-layout: full
 format:
   html:
     css: about-page.css
-description: "Data, Modeling & Research Engineering"
+description: "Economic Research & Data Science"
 ---
 
 ```{=html}
@@ -15,7 +15,7 @@ description: "Data, Modeling & Research Engineering"
     </div>
     <div class="about-identity">
       <h1 id="profile-name">João R. Leripio</h1>
-      <p class="about-role">Forecasting, statistical modeling & data science</p>
+      <p class="about-role">Economic Research & Data Science</p>
       <div class="about-bio"><p>I hold a master’s degree in Economics and specialize in forecasting and statistical modeling. For nearly a decade, I have combined data science, data engineering, and software development to enhance analytical work, automate processes, and build scalable solutions. <a class="about-linkedin" href="https://linkedin.com/in/leripiorenato">Connect with me on LinkedIn ↗</a></p></div>
     </div>
 

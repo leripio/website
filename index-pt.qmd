@@ -4,7 +4,7 @@ page-layout: full
 format:
   html:
     css: about-page.css
-description: "Dados, Modelagem e Engenharia de Pesquisa"
+description: "Pesquisa Econômica e Ciência de dados"
 ---
 
 ```{=html}
@@ -15,7 +15,7 @@ description: "Dados, Modelagem e Engenharia de Pesquisa"
     </div>
     <div class="about-identity">
       <h1 id="profile-name">João R. Leripio</h1>
-      <p class="about-role">Previsão, modelagem estatística e ciência de dados</p>
+      <p class="about-role">Pesquisa Econômica e Ciência de dados</p>
       <div class="about-bio"><p>Sou mestre em Economia, especialista em previsão e modelagem estatística. Há quase dez anos, combino ciência de dados, engenharia de dados e desenvolvimento de software para enriquecer análises, automatizar processos e criar soluções escaláveis. <a class="about-linkedin" href="https://linkedin.com/in/leripiorenato">Conecte-se comigo no LinkedIn ↗</a></p></div>
     </div>
 
